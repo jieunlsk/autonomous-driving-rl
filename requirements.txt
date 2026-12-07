@@ -1,0 +1,8 @@
+# Dependencies identified in the dissertation; original versions not recovered.
+# This is an archival inventory, not a tested or complete environment lockfile.
+numpy
+torch
+stable-baselines3
+gym
+gym-donkeycar
+tensorboard
