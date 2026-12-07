@@ -67,9 +67,11 @@ requirements.txt         Unpinned dependency inventory
 
 Python, PyTorch, NumPy, Stable-Baselines3, OpenAI Gym, DonkeyCar and TensorBoard.
 
-## Reproduction status
+## Project Availability
 
-The training script depends on a compatible simulator, an external autoencoder module and its trained checkpoint. These are not included, and the original working directory, training data and exact dependency versions are unavailable. The figures are from the original experiments, not a new run. Historical Gym and Stable-Baselines3 compatibility also needs verification. See [recovery notes](docs/recovery-notes.md) for the specific blockers and original settings. No new training or runtime verification is claimed.
+This repository preserves the core implementation, experimental results and interface designs from my original undergraduate research. Full replication requires the original autoencoder package, trained model checkpoints, supporting scripts and a compatible DonkeyCar simulation environment.
+
+The results presented are from the original experiments. The archived implementation has not been rerun. Further technical details are available in the [recovery notes](docs/recovery-notes.md).
 
 ## Attribution
 
